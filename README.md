@@ -81,7 +81,7 @@ F1 of U-EHR on AgentEHR-Bench (MIMIC-IV), from Table 1 of the paper:
 Requires Linux, an NVIDIA GPU, Python 3.10 and JDK 21.
 
 ```bash
-git clone <repository-url> U-EHR && cd U-EHR
+git clone https://github.com/wuhao050698/U-EHR.git && cd U-EHR
 pip install -r requirements.txt
 bash scripts/setup.sh                # downloads AgentEHR into third_party/
 export JAVA_HOME=/path/to/jdk-21
