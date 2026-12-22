@@ -63,7 +63,7 @@ $$\mathrm{UCB}(m) = (1-\lambda) \cdot \mathrm{sim}(\mathbf{e}_q, \mathbf{e}_m) +
 
 ## Results
 
-F1 of U-EHR on AgentEHR-Bench (MIMIC-IV), from Table 1 of the paper:
+F1 of U-EHR on [AgentEHR-Bench](https://huggingface.co/datasets/BlueZeros/AgentEHR-Bench) (MIMIC-IV), from Table 1 of the paper:
 
 | Backbone | Diagnoses | Labevents | Microbiology | Prescriptions | Procedures | Transfers | **Avg.** |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -95,7 +95,7 @@ U-EHR runs on top of [AgentEHR](https://github.com/BlueZeros/AgentEHR). `setup.s
 hf download BlueZeros/AgentEHR-Bench --repo-type dataset --local-dir data/AgentEHR-Bench
 ```
 
-**AgentEHR-Bench.** The experiments use `MIMICIVAgentBench/sample`, with 100 cases per task. The data is derived from MIMIC-IV, so keep it and all run outputs local, in line with the [PhysioNet](https://physionet.org/content/mimiciv/) data use terms.
+**[AgentEHR-Bench](https://huggingface.co/datasets/BlueZeros/AgentEHR-Bench).** The experiments use `MIMICIVAgentBench/sample`, with 100 cases per task. The data is derived from MIMIC-IV, so keep it and all run outputs local, in line with the [PhysioNet](https://physionet.org/content/mimiciv/) data use terms.
 
 **CN-EHR.** The Chinese dataset is not included in this repository. For research use, please contact [hwubx@connect.ust.hk](mailto:hwubx@connect.ust.hk).
 
