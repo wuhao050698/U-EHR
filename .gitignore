@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+# Patient-level data and anything derived from it must never be committed
+data/
+results/
+cache/
+logs/
+*.db
+*.log
+memory_bank*.json
+embedding_cache.json
+third_party/
